@@ -1,0 +1,6 @@
+{
+  "name": "HomeEye",
+  "description": "WebRTC 실시간 스마트 홈 CCTV 모니터링 및 기기 관리 플랫폼",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

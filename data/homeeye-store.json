@@ -1,0 +1,47 @@
+{
+  "nextUserId": 2,
+  "nextDeviceId": 4,
+  "users": [
+    {
+      "id": 1,
+      "nickname": "홈아이 체험 계정",
+      "email": "demo@homeeye.app",
+      "passwordHash": "080f8790a12af8fe55bef511b3432638:9dc3a5f6d137a0af0e43ab30d9f3890634ee86552c33bc6aea3ef19c7d3fcba231da1efb78312a714d6e5164c38800bb5e81984bfdc688514ecb032271e5a2e5",
+      "role": "USER",
+      "createdAt": "2026-12-09T06:39:20.979Z",
+      "updatedAt": "2026-12-09T06:39:20.979Z"
+    }
+  ],
+  "devices": [
+    {
+      "id": 1,
+      "userId": 1,
+      "deviceId": "demo-cam-living-room",
+      "deviceName": "거실 메인 CCTV",
+      "deviceRole": "CAMERA",
+      "lastSeenAt": "2026-12-09T06:39:20.979Z",
+      "createdAt": "2026-12-09T06:39:20.979Z",
+      "updatedAt": "2026-12-09T06:39:20.979Z"
+    },
+    {
+      "id": 2,
+      "userId": 1,
+      "deviceId": "demo-cam-entrance",
+      "deviceName": "현관 입구 카메라",
+      "deviceRole": "CAMERA",
+      "lastSeenAt": "2026-12-09T06:39:20.979Z",
+      "createdAt": "2026-12-09T06:39:20.979Z",
+      "updatedAt": "2026-12-09T06:39:20.979Z"
+    },
+    {
+      "id": 3,
+      "userId": 1,
+      "deviceId": "demo-viewer-desktop",
+      "deviceName": "관제 데스크톱 뷰어",
+      "deviceRole": "MONITOR",
+      "lastSeenAt": "2026-12-09T06:39:20.979Z",
+      "createdAt": "2026-12-09T06:39:20.979Z",
+      "updatedAt": "2026-12-09T06:39:20.979Z"
+    }
+  ]
+}
